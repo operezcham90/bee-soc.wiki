@@ -172,3 +172,31 @@ The repository [device-tree-xlnx](https://github.com/Xilinx/device-tree-xlnx) is
 Then File > New > Board Support Project. Select the option device_tree and continue. The generated files have the extension .dts and have to be compiled into .dtb.
 
 ![Device Tree Source](https://i.imgur.com/TsARHux.png)
+
+To generate the binary file, the Linux terminal is used.
+
+```
+cpp -nostdinc -I include -I arch  -undef -x assembler-with-cpp  system-top.dts system-top.dts.preprocessed
+sudo apt-get install device-tree-compiler
+dtc -I dts -O dtb -i . -o devicetree.dtb system-top.dts.preprocessed
+```
+
+### Root File System
+
+An SD card is used as root file system. Two partitions are created using gparted.
+
+![gparted](https://i.imgur.com/65R54dM.png)
+
+The root folder structure is downloaded and written to the SD card.
+
+```
+wget http://releases.linaro.org/archive/12.12/ubuntu/vexpress/linaro-precise-ubuntu-desktop-20121124-560.tar.gz
+sudo tar --strip-components=3 -C /media/ubuntu/rootfs -xzpf linaro-precise-ubuntu-desktop-20121124-560.tar.gz binary/boot/filesystem.dir
+ls /media/ubuntu/rootfs/
+```
+
+![Root folders](https://i.imgur.com/65R54dM.png)
+
+### Environment Configuration
+The [uEnv.txt](https://github.com/operezcham90/bee-soc/blob/master/uEnv.txt) file is included to override the default boot sequence. It allows to use the SD card as root file system and prints a custom message.
+
