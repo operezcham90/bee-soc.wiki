@@ -164,3 +164,9 @@ root@xilinx-zc706-2017_3:/# umount /mnt
 Confirmation:
 
 ![File](https://i.imgur.com/YAQq3bW.png)
+
+# Testing PS and PL
+
+A block design was made using Vivado 2017.3. It allows to output 4 bits through the GPIO LEDs in the board. The output that is received from the PS is first negated, to make sure the PL is used.
+
+![Block Design](https://i.imgur.com/kp7Uc9M.png)
