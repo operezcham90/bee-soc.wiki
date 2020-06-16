@@ -186,4 +186,5 @@ set_property PACKAGE_PIN A17 [get_ports led_4bits[0]]
 set_property IOSTANDARD LVCMOS15 [get_ports led_4bits[0]]
 ```
 
-Se hace el proceso de síntesis que genera el bitstream (.bit), este archivo se exporta para ser usado más adelante por el Xilinx SDK.
+The synthesis process is started and the bitstream (.bit) is created, this file is exported to be used with Xilinx SDK.
+
