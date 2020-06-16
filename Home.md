@@ -188,3 +188,6 @@ set_property IOSTANDARD LVCMOS15 [get_ports led_4bits[0]]
 
 The synthesis process is started and the bitstream (.bit) is created, this file is exported to be used with Xilinx SDK.
 
+## Operating System
+
+### First Stage Boot Loader
