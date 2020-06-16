@@ -200,3 +200,25 @@ ls /media/ubuntu/rootfs/
 ### Environment Configuration
 The [uEnv.txt](https://github.com/operezcham90/bee-soc/blob/master/uEnv.txt) file is included to override the default boot sequence. It allows to use the SD card as root file system and prints a custom message.
 
+### Boot Partition
+
+The generated files are copied to the BOOT partition of the SD card.
+
+![Boot partition](https://i.imgur.com/yXUocq5.png)
+
+## Using GPIO
+
+The following commands set two output bits as 1 (on). The output LEDs show the opossite result (off) because of the PL configuration.
+
+```
+root@linaro-ubuntu-desktop:/# echo 902 > /sys/class/gpio/export
+root@linaro-ubuntu-desktop:/# echo 903 > /sys/class/gpio/export
+root@linaro-ubuntu-desktop:/# echo out > /sys/class/gpio/gpio902/direction
+root@linaro-ubuntu-desktop:/# echo 1 > /sys/class/gpio/gpio902/value
+root@linaro-ubuntu-desktop:/# echo out > /sys/class/gpio/gpio903/direction
+root@linaro-ubuntu-desktop:/# echo 1 > /sys/class/gpio/gpio903/value
+```
+
+The output is "1100", or the negation of "0011".
+
+![Output LEDs](https://i.imgur.com/nWop0fg.png)
