@@ -167,6 +167,8 @@ Confirmation:
 
 # Testing PS and PL
 
+## Reconfigurable Hardware
+
 A block design was made using Vivado 2017.3. It allows to output 4 bits through the GPIO LEDs in the board. The output that is received from the PS is first negated, to make sure the PL is used.
 
 ![Block Design](https://i.imgur.com/kp7Uc9M.png)
@@ -183,3 +185,5 @@ set_property IOSTANDARD LVCMOS25 [get_ports led_4bits[1]]
 set_property PACKAGE_PIN A17 [get_ports led_4bits[0]]
 set_property IOSTANDARD LVCMOS15 [get_ports led_4bits[0]]
 ```
+
+Se hace el proceso de síntesis que genera el bitstream (.bit), este archivo se exporta para ser usado más adelante por el Xilinx SDK.
