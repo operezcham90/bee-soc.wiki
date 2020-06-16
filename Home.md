@@ -12,48 +12,7 @@ The instructions of the tutorial video ["Building a Hardware and Software Projec
 
 It is not mentioned in the video, but switch SW11 should be set to JTAG mode (00000).
 
-The result of the Hello World template was correct. A second template was used to perform peripheral tests. The results of the second test were:
-
-```
----Entering main---
-
-
- Running ScuGicSelfTestExample() for ps7_scugic_0...
-ScuGicSelfTestExample PASSED
-ScuGic Interrupt Setup PASSED
-
-Running GpioOutputExample() for axi_gpio_0...
-GpioOutputExample PASSED.
-
- Running DcfgSelfTestExample() for ps7_dev_cfg_0...
-DcfgSelfTestExample PASSED
-
- Running XDmaPs_Example_W_Intr() for ps7_dma_s...
-Test round 0
-XDmaPs_Example_W_Intr PASSED
-
- Running Interrupt Test  for ps7_ethernet_0...
-EmacPsDmaIntrExample PASSED
-
- Running IicPsSelfTestExample() for ps7_i2c_0...
-IicPsSelfTestExample PASSED
-
- Running QspiSelfTestExample() for ps7_qspi_0...
-QspiPsSelfTestExample PASSED
-
- Running ScuTimerPolledExample() for ps7_scutimer_0...
-ScuTimerPolledExample PASSED
-
- Running Interrupt Test  for ps7_scutimer_0...
-ScuTimerIntrExample PASSED
-
- Running Interrupt Test  for ps7_scuwdt_0...
-ScuWdtIntrExample PASSED
-
- Running Interrupt Test  for ps7_ttc_0...
-TtcIntrExample PASSED
----Exiting main---
-```
+The result of the Hello World template was correct. A second template was used to perform peripheral tests.
 
 # Testing Linux
 
