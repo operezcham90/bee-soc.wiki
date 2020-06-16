@@ -195,7 +195,7 @@ sudo tar --strip-components=3 -C /media/ubuntu/rootfs -xzpf linaro-precise-ubunt
 ls /media/ubuntu/rootfs/
 ```
 
-![Root folders](https://i.imgur.com/65R54dM.png)
+![Root folders](https://i.imgur.com/MA4hhL3.png)
 
 ### Environment Configuration
 The [uEnv.txt](https://github.com/operezcham90/bee-soc/blob/master/uEnv.txt) file is included to override the default boot sequence. It allows to use the SD card as root file system and prints a custom message.
