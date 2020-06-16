@@ -202,7 +202,7 @@ The [uEnv.txt](https://github.com/operezcham90/bee-soc/blob/master/uEnv.txt) fil
 
 ### Boot Partition
 
-The generated files are copied to the BOOT partition of the SD card.
+The generated files are copied to the BOOT partition of the SD card. The uImage file could be generated using cross-compilation or copied from the [prebuilt releases](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841837/Zynq+2015.2+Release).
 
 ![Boot partition](https://i.imgur.com/yXUocq5.png)
 
