@@ -8,7 +8,11 @@ The Honeybee Search Algorithm (HSA) has been tested in other architectures such 
 
 This test used Vivado HLx 2019.1, more recent versions have replaced Xilinx SDK with Vitis.
 
-The instructions of the tutorial video ["Building a Hardware and Software Project, Targeting the Zynq ZC702 Evaluation kit"](https://www.xilinx.com/video/fpga/building-hardware-software-zc702-evaluation-kit.html) were followed. It is not mentioned that switch SW11 should be set to JTAG mode (00000). The result of the Hello World template was correct. A second template was used to perform peripheral tests. The results of the second test were:
+The instructions of the tutorial video ["Building a Hardware and Software Project, Targeting the Zynq ZC702 Evaluation kit"](https://www.xilinx.com/video/fpga/building-hardware-software-zc702-evaluation-kit.html) were followed.
+
+It is not mentioned in the video, but switch SW11 should be set to JTAG mode (00000).
+
+The result of the Hello World template was correct. A second template was used to perform peripheral tests. The results of the second test were:
 
 ```
 ---Entering main---
