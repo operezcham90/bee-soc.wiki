@@ -53,4 +53,5 @@ TtcIntrExample PASSED
 
 # Linux Installation
 
-Most of the suggest that Linux should be cross-compiled in order to be installed on Zynq. But it is possible to use [Linux Prebuilt Images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images), this test uses the [Zynq 2015.2 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841837/Zynq+2015.2+Release).
+Most of the sources suggest that Linux should be cross-compiled in order to be installed on Zynq. But it is possible to use [Linux Prebuilt Images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images), this test uses the [Zynq 2015.2 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841837/Zynq+2015.2+Release).
+
