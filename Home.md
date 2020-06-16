@@ -76,7 +76,7 @@ The SD card was inserted before powering the board.
 
 Both the UART and Ethernet cables were used.
 
-![Cables](https://i.imgur.com/99EeUCR.png)
+![Cables](https://i.imgur.com/sMz4g7n.png)
 
 After powering up the board, the PC detects a new device. The SDK Terminal can be used to send and recibe text using UART.
 
