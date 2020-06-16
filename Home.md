@@ -57,9 +57,10 @@ TtcIntrExample PASSED
 
 # Linux Installation
 
-Most of the sources suggest that Linux should be cross-compiled in order to be installed on Zynq. But it is possible to use [Linux Prebuilt Images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images), this test uses the [Zynq 2015.2 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841837/Zynq+2015.2+Release).
+Most of the sources suggest that Linux should be cross-compiled in order to be installed on Zynq. But it is possible to use [Linux Prebuilt Images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images), this test uses the [Zynq 2015.2 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841837/Zynq+2015.2+Release). Xilinx SDK 2017.3 was used.
 
 An SD card was formatted using FAT32 and the following files were copied to the root folder:
+
 * zc70x/zc706/boot.bin
 * uImage
 * uramdisk.image.gz
@@ -67,4 +68,99 @@ An SD card was formatted using FAT32 and the following files were copied to the 
 
 SW11 was set to SD program mode (00110).
 
-![SW11](https://i.imgur.com/JvGBryX.png?1)
+![SW11](https://i.imgur.com/8GRIOfN.png)
+
+The SD card was inserted before powering the board.
+
+![SD card](https://i.imgur.com/tNXQdWv.png)
+
+Both the UART and Ethernet cables were used.
+
+![Cables](https://i.imgur.com/99EeUCR.png)
+
+After powering up the board, the PC detects a new device. The SDK Terminal can be used to send and recibe text using UART.
+
+![SDK Terminal](https://i.imgur.com/AMiS0da.png)
+
+Once the boot sequence ends, Linux asks for user and password (root, root).
+
+```
+zynq login: root
+Password: 
+login[959]: root login on 'ttyPS0'
+```
+
+Commands `mkdir` and `cd` are available, but the file system is not persistent by default.
+
+```
+root@zynq:~# mkdir hola
+root@zynq:~# cd hola
+root@zynq:~/hola#
+```
+
+Internet access is possible using `wget` (only HTTP, HTTPS fails).
+
+```
+root@zynq:~/hola# wget http://google.com
+Connecting to google.com (172.217.8.110:80)
+Connecting to www.google.com (172.217.2.196:80)
+
+index.html           100% |*******************************| 12027   0:00:00 ETA
+```
+
+The USB port was tested using an adapter and an USB flash drive.
+
+![USB](https://i.imgur.com/025WxXC.png)
+
+The list of the available disks shows the partitions of the drive (sda1 and sda2).
+
+```
+root@xilinx-zc706-2017_3:~# fdisk -l
+
+Disk /dev/mmcblk0: 7948 MB, 7948206080 bytes
+255 heads, 63 sectors/track, 966 cylinders
+Units = cylinders of 16065 * 512 = 8225280 bytes
+
+        Device Boot      Start         End      Blocks  Id System
+/dev/mmcblk0p1               1         967     7759872   c Win95 FAT32 (LBA)
+Partition 1 has different physical/logical endings:
+     phys=(965, 254, 63) logical=(966, 47, 41)
+
+Disk /dev/sda: 30.9 GB, 30966546432 bytes
+255 heads, 63 sectors/track, 3764 cylinders
+Units = cylinders of 16065 * 512 = 8225280 bytes
+
+   Device Boot      Start         End      Blocks  Id System
+/dev/sda1               1        3765    30236160   7 HPFS/NTFS
+/dev/sda2            3765        3765         512   e Win95 FAT16 (LBA)
+```
+
+In order to read or write, the partition should be mounted.
+
+```
+root@xilinx-zc706-2017_3:/mnt# mount /dev/sda2 /mnt
+root@xilinx-zc706-2017_3:/mnt# cd /mnt
+```
+
+The `cat` command is available to print the contents of text files.
+
+```
+root@xilinx-zc706-2017_3:/mnt# cat saludo.txt
+Hola ZC706root@xilinx-zc706-2017_3:/mnt#
+```
+
+Files and folders can be written.
+
+```
+root@xilinx-zc706-2017_3:/mnt# mkdir respuesta
+root@xilinx-zc706-2017_3:/mnt# cd respuesta
+root@xilinx-zc706-2017_3:/mnt/respuesta# echo Hola desde la ZC706 > respuesta.txt
+root@xilinx-zc706-2017_3:/mnt/respuesta# cat respuesta.txt
+Hola desde la ZC706
+root@xilinx-zc706-2017_3:/mnt/respuesta# cd /
+root@xilinx-zc706-2017_3:/# umount /mnt
+```
+
+Confirmation:
+
+![File](https://i.imgur.com/YAQq3bW.png)
