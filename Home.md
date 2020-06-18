@@ -245,7 +245,7 @@ npm -v
 sudo update-ca-certificates
 ```
 
-# Upgrade
+# Upgrade OS
 
 ```
 do-release-upgrade
