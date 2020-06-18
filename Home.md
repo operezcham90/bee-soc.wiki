@@ -247,19 +247,3 @@ node -v
 apt-get install npm
 npm -v
 ```
-
-### Upgrade
-
-Download and compile NodeJS.
-
-```
-sudo apt-get install curl
-curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
-sudo apt-get install -y nodejs
-
-wget https://nodejs.org/dist/v12.18.1/node-v12.18.1.tar.gz
-tar -xvf node-v12.18.1.tar.gz
-cd node*
-./configure
-make -j4
-```
