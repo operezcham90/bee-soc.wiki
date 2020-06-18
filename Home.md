@@ -246,12 +246,6 @@ ntpdate 129.6.15.28
 sudo update-ca-certificates
 ```
 
-# Upgrade OS
-
-```
-do-release-upgrade
-```
-
 # NodeJS (WIP)
 
 Use a greater version of Linaro.
