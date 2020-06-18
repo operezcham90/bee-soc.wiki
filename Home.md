@@ -227,7 +227,7 @@ The output is "1100", or the negation of "0011".
 
 Make sure the board has Internet access to use Telnet. Follow the instructions of ["Installation & Configuration of Telnet Server || Ubuntu/Debian"](https://www.youtube.com/watch?v=wf5EQM4FCZU). To enable root login follow the instructions of [this forum post](https://www.unix.com/linux/42697-how-enable-telnet-root-user.html).
 
-# NodeJS (Old Version)
+# NodeJS
 
 Use the following commands to install and verify.
 
@@ -239,18 +239,24 @@ apt-get install npm
 npm -v
 ```
 
-# NodeJS (Current)
+# Allow HTTPS.
+
+```
+sudo update-ca-certificates
+```
+
+# Upgrade
+
+```
+do-release-upgrade
+```
+
+# NodeJS (WIP)
 
 Use a greater version of Linaro.
 
 ```
 https://releases.linaro.org/archive/15.06/ubuntu/vexpress/linaro-vivid-nano-20150618-705.tar.gz
-```
-
-Allow HTTPS.
-
-```
-sudo update-ca-certificates
 ```
 
 Download and compile NodeJS.
