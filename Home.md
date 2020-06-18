@@ -206,7 +206,7 @@ The generated files are copied to the BOOT partition of the SD card. The uImage 
 
 ![Boot partition](https://i.imgur.com/yXUocq5.png)
 
-## Using GPIO
+### Using GPIO
 
 The following commands set two output bits as 1 (on). The output LEDs show the opossite result (off) because of the PL configuration.
 
@@ -223,11 +223,20 @@ The output is "1100", or the negation of "0011".
 
 ![Output LEDs](https://i.imgur.com/nWop0fg.png)
 
-# Telnet
+# Other
+
+## Telnet
 
 Make sure the board has Internet access to use Telnet. Follow the instructions of ["Installation & Configuration of Telnet Server || Ubuntu/Debian"](https://www.youtube.com/watch?v=wf5EQM4FCZU). To enable root login follow the instructions of [this forum post](https://www.unix.com/linux/42697-how-enable-telnet-root-user.html).
 
-# NodeJS
+## Allow HTTPS
+
+```
+ntpdate 129.6.15.28
+sudo update-ca-certificates
+```
+
+## NodeJS
 
 Use the following commands to install and verify.
 
@@ -239,20 +248,7 @@ apt-get install npm
 npm -v
 ```
 
-# Allow HTTPS
-
-```
-ntpdate 129.6.15.28
-sudo update-ca-certificates
-```
-
-# NodeJS (WIP)
-
-Use a greater version of Linaro.
-
-```
-https://releases.linaro.org/archive/15.06/ubuntu/vexpress/linaro-vivid-nano-20150618-705.tar.gz
-```
+### Upgrade
 
 Download and compile NodeJS.
 
@@ -263,4 +259,3 @@ cd node*
 ./configure
 make -j4
 ```
-
