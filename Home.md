@@ -245,5 +245,6 @@ apt-get install nodejs
 reboot
 node -v
 apt-get install npm
+npm config set registry http://registry.npmjs.org/
 npm -v
 ```
