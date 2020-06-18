@@ -239,7 +239,7 @@ apt-get install npm
 npm -v
 ```
 
-# Allow HTTPS.
+# Allow HTTPS
 
 ```
 sudo update-ca-certificates
