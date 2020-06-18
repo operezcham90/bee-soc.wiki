@@ -241,6 +241,12 @@ npm -v
 
 # NodeJS (Current)
 
+Use a greater version of Linaro.
+
+```
+https://releases.linaro.org/archive/15.06/ubuntu/vexpress/linaro-vivid-nano-20150618-705.tar.gz
+```
+
 Allow HTTPS.
 
 ```
