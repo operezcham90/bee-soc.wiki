@@ -227,7 +227,7 @@ The output is "1100", or the negation of "0011".
 
 Make sure the board has Internet access to use Telnet. Follow the instructions of ["Installation & Configuration of Telnet Server || Ubuntu/Debian"](https://www.youtube.com/watch?v=wf5EQM4FCZU). To enable root login follow the instructions of [this forum post](https://www.unix.com/linux/42697-how-enable-telnet-root-user.html).
 
-# NodeJS
+# NodeJS (Old Version)
 
 Use the following commands to install and verify.
 
@@ -238,3 +238,22 @@ node -v
 apt-get install npm
 npm -v
 ```
+
+# NodeJS (Current)
+
+Allow HTTPS.
+
+```
+sudo update-ca-certificates
+```
+
+Download and compile NodeJS.
+
+```
+wget https://nodejs.org/dist/v12.18.1/node-v12.18.1.tar.gz
+tar -xvf node-v12.18.1.tar.gz
+cd node*
+./configure
+make -j4
+```
+
