@@ -242,6 +242,7 @@ npm -v
 # Allow HTTPS
 
 ```
+ntpdate 129.6.15.28
 sudo update-ca-certificates
 ```
 
