@@ -251,13 +251,13 @@ npm -v
 
 ## Write to Physical Memory
 
-Instal busybox devmem.
+Install busybox devmem.
 
 ```
 sudo apt-get install busybox
 ```
 
-Read and Write commands.
+Read and write commands.
 
 ```
 sudo busybox devmem 0x12345678
