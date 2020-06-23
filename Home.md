@@ -248,3 +248,18 @@ apt-get install npm
 npm config set registry http://registry.npmjs.org/
 npm -v
 ```
+
+## Write to Physical Memory
+
+Instal busybox devmem.
+
+```
+sudo apt-get install busybox
+```
+
+Read and Write commands.
+
+```
+sudo busybox devmem 0x12345678
+sudo busybox devmem 0x12345678 w 0x9abcdef0
+```
