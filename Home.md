@@ -263,3 +263,7 @@ Read and write commands.
 sudo busybox devmem 0x12345678
 sudo busybox devmem 0x12345678 w 0x9abcdef0
 ```
+
+## Newer Ubuntu
+
+https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842231/Zynq-7000+AP+SoC+-+Installing+the+Ubuntu+Desktop+on+PetaLinux+and+Demo+Tech+Tip
