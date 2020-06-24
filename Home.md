@@ -67,7 +67,7 @@ Connecting to www.google.com (172.217.2.196:80)
 index.html           100% |*******************************| 12027   0:00:00 ETA
 ```
 
-The USB port was tested using an adapter and an USB flash drive.
+The USB port was tested using an adapter and an USB flash drive. This test uses the 2017.3 Linux Release.
 
 ![USB](https://i.imgur.com/025WxXC.png)
 
@@ -200,7 +200,7 @@ ls /media/ubuntu/rootfs/
 ### Environment Configuration
 The [uEnv.txt](https://github.com/operezcham90/bee-soc/blob/master/uEnv.txt) file is included to override the default boot sequence. It allows to use the SD card as root file system and prints a custom message.
 
-### Boot Partition
+### Copy Files to SD
 
 The generated files are copied to the BOOT partition of the SD card. The uImage file could be generated using cross-compilation or copied from the [prebuilt releases](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841837/Zynq+2015.2+Release).
 
@@ -263,7 +263,3 @@ Read and write commands.
 sudo busybox devmem 0x12345678
 sudo busybox devmem 0x12345678 w 0x9abcdef0
 ```
-
-## Newer Ubuntu
-
-https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842231/Zynq-7000+AP+SoC+-+Installing+the+Ubuntu+Desktop+on+PetaLinux+and+Demo+Tech+Tip
