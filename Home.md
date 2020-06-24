@@ -263,3 +263,27 @@ Read and write commands.
 sudo busybox devmem 0x12345678
 sudo busybox devmem 0x12345678 w 0x9abcdef0
 ```
+
+## Enable USB
+
+Add this to the devicetree (and delete the original usb_0).
+
+```
+		usb_0: usb@e0002000 {
+			compatible = "xlnx,zynq-usb-2.20.a", "chipidea,usb2";
+			clocks = <&clkc 28>;
+			dr_mode = "otg";
+			interrupt-parent = <&intc>;
+			interrupts = <0 21 4>;
+			reg = <0xe0002000 0x1000>;
+			usb-phy = <&usb_phy0>;
+		};
+
+		usb_phy0: phy0 {
+			compatible = "ulpi-phy";
+			#phy-cells = <0>;
+			reg = <0xe0002000 0x1000>;
+			view-port = <0x170>;
+			drv-vbus;
+		};
+```
