@@ -272,4 +272,4 @@ Use [Zynq Linux 2016.1 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/
 dtc -I dtb -O dts -o devicetree.dts devicetree.dtb
 ```
 
-Generate your custom devicetree using Xilinx SDK. Identify the differences such as AXI GPIO interfaces and add them to the template. 
+Generate your custom devicetree using Xilinx SDK. Compile and decompile. Search for amba_pl.
