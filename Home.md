@@ -266,12 +266,8 @@ sudo busybox devmem 0x12345678 w 0x9abcdef0
 
 ## Enable USB
 
-Download the [Zynq Linux 2016.1 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842531/Zynq+2016.1+Release) decompile the devicetree to use it as a template.
+Download the [Zynq Linux 2016.1 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842531/Zynq+2016.1+Release).
 
-```
-dtc -I dtb -O dts -o devicetree.dts devicetree.dtb
-```
+Replace the 2015.2 devicetree and uImage with the 2016.1 files, but keep the 2015.2 u-boot.elf.
 
-Also use the 2016.1 uImage, but keep the 2015.2 u-boot.elf.
-
-AXI GPIO will be disabled, use the statandard GPIO from the FIXED_IO.
+AXI GPIO drivers will be disabled but busybox read and write commands can be used without problem.
