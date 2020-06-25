@@ -274,4 +274,4 @@ dtc -I dtb -O dts -o devicetree.dts devicetree.dtb
 
 Generate your custom devicetree using Xilinx SDK. Compile and decompile. Search for amba_pl.
 
-file:///C:/Users/dell_/Downloads/usb_zc706.pdf
+https://forums.xilinx.com/t5/Embedded-Linux/Petalinux-2016-3-zynq-7010-USB-not-working/td-p/737696
