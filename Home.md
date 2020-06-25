@@ -273,3 +273,5 @@ dtc -I dtb -O dts -o devicetree.dts devicetree.dtb
 ```
 
 Generate your custom devicetree using Xilinx SDK. Compile and decompile. Search for amba_pl.
+
+file:///C:/Users/dell_/Downloads/usb_zc706.pdf
