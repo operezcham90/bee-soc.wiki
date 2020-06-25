@@ -266,12 +266,12 @@ sudo busybox devmem 0x12345678 w 0x9abcdef0
 
 ## Enable USB
 
-Use [Zynq Linux 2016.1 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842531/Zynq+2016.1+Release) decompile the devicetree to use it as a template.
+Download the [Zynq Linux 2016.1 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842531/Zynq+2016.1+Release) decompile the devicetree to use it as a template.
 
 ```
 dtc -I dtb -O dts -o devicetree.dts devicetree.dtb
 ```
 
-Generate your custom devicetree using Xilinx SDK. Compile and decompile. Search for amba_pl.
+Also use the 2016.1 uImage, but keep the 2015.2 u-boot.elf.
 
-https://forums.xilinx.com/t5/Embedded-Linux/Petalinux-2016-3-zynq-7010-USB-not-working/td-p/737696
+AXI GPIO will be disabled, use the statandard GPIO from the FIXED_IO.
