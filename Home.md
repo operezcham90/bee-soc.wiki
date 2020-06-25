@@ -271,3 +271,9 @@ Download the [Zynq Linux 2016.1 Release](https://xilinx-wiki.atlassian.net/wiki/
 Replace the 2015.2 devicetree and uImage with the 2016.1 files, but keep the 2015.2 u-boot.elf.
 
 AXI GPIO drivers will be disabled but busybox read and write commands can be used without problem.
+
+## Build Tools
+```
+sudo apt-get update
+sudo apt-get install build-essential
+```
