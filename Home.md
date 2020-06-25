@@ -249,6 +249,15 @@ npm config set registry http://registry.npmjs.org/
 npm -v
 ```
 
+### Recent Version
+
+```
+wget http://nodejs.org/dist/v12.18.1/node-v12.18.1-linux-armv7l.tar.xz
+tar xf archive.tar.xz
+cd node-v12*
+
+```
+
 ## Write to Physical Memory
 
 Install busybox devmem.
