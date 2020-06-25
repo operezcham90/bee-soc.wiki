@@ -266,24 +266,10 @@ sudo busybox devmem 0x12345678 w 0x9abcdef0
 
 ## Enable USB
 
-Add this to the devicetree (and delete the original usb_0).
+Use [Zynq Linux 2016.1 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842531/Zynq+2016.1+Release) decompile the devicetree to use it as a template.
 
 ```
-		usb_0: usb@e0002000 {
-			compatible = "xlnx,zynq-usb-2.20.a", "chipidea,usb2";
-			clocks = <&clkc 28>;
-			dr_mode = "otg";
-			interrupt-parent = <&intc>;
-			interrupts = <0 21 4>;
-			reg = <0xe0002000 0x1000>;
-			usb-phy = <&usb_phy0>;
-		};
-
-		usb_phy0: phy0 {
-			compatible = "ulpi-phy";
-			#phy-cells = <0>;
-			reg = <0xe0002000 0x1000>;
-			view-port = <0x170>;
-			drv-vbus;
-		};
+dtc -I dtb -O dts -o devicetree.dts devicetree.dtb
 ```
+
+Generate your custom devicetree using Xilinx SDK. Identify the differences such as AXI GPIO interfaces and add them to the template. 
