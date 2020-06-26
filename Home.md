@@ -262,6 +262,10 @@ make
 sudo make install
 ```
 
+### v0.11.13
+
+This version adds native promise support.
+
 ## Write to Physical Memory
 
 Install busybox devmem.
