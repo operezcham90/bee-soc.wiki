@@ -249,13 +249,17 @@ npm config set registry http://registry.npmjs.org/
 npm -v
 ```
 
-### Recent Version
+### v0.11.9
+
+First install the essential build tools.
 
 ```
-wget http://nodejs.org/dist/v12.18.1/node-v12.18.1-linux-armv7l.tar.xz
-tar xf archive.tar.xz
-cd node-v12*
-
+wget http://nodejs.org/dist/v0.11.9/node-v0.11.9.tar.gz
+tar -zxvf node-v0.11.9.tar.gz
+cd node-v0.11.9
+./configure --without-snapshot --dest-cpu=arm --dest-os=linux
+make
+sudo make install
 ```
 
 ## Write to Physical Memory
