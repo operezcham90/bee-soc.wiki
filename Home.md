@@ -300,10 +300,18 @@ AXI GPIO drivers will be disabled but busybox read and write commands can be use
 
 ## Build Tools
 
+Default version:
+
 ```
 sudo apt-get update
 sudo apt-get install build-essential
+```
+
+Update version
+
+```
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
 sudo apt-get install gcc g++ gcc-5 g++-5 gcc-6 g++-6
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /usr/bin/g++ g++ /usr/bin/g++-6
 ```
