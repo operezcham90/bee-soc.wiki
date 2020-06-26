@@ -249,9 +249,18 @@ npm config set registry http://registry.npmjs.org/
 npm -v
 ```
 
+### OpenCV.js
+
+See the examples. Download:
+
+```
+wget https://docs.opencv.org/master/opencv.js
+wget https://docs.opencv.org/master/utils.js
+```
+
 ### v0.11.9
 
-First install the essential build tools.
+First install the essential build tools. Then use the following commands:
 
 ```
 wget http://nodejs.org/dist/v0.11.9/node-v0.11.9.tar.gz
