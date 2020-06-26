@@ -4,9 +4,9 @@ The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.
 
 # Reconfigurable Hardware
 
-The design uses [AXI GPIO](https://www.xilinx.com/support/documentation/ip_documentation/axi_gpio/v2_0/pg144-axi-gpio.pdf) to allow communication between PS and PL. [Vivado HLx 2017.3](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive.html) was used. 8 integers (32 bit) are received as input, the [Sobel filter](https://en.wikipedia.org/wiki/Sobel_operator) is computed and returned as a single integer.
+The design uses [AXI GPIO](https://www.xilinx.com/support/documentation/ip_documentation/axi_gpio/v2_0/pg144-axi-gpio.pdf) to allow communication between PS and PL. [Vivado HLx 2017.3](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive.html) was used. 8 integers (32 bit) are received as input, the [Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator) is computed and returned as a single integer.
 
-The 9 input integers have to be written into the following physical memory addresses:
+The 8 input integers have to be written into the following physical memory addresses:
 
 ```
 0x41200000
