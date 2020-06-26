@@ -307,7 +307,7 @@ sudo apt-get update
 sudo apt-get install build-essential
 ```
 
-Update version
+Update version [[source](https://tuxamito.com/wiki/index.php/Installing_newer_GCC_versions_in_Ubuntu)]
 
 ```
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
