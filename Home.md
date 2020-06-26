@@ -11,7 +11,7 @@ Linux can be installed in the PS. It is common to [build Linux](https://xilinx-w
 
 The following files are used:
 
-* u-boot.elf (2015.2)
-* devicetree.dtb (2016.1)
-* uImage (2016.1)
+* u-boot.elf (2015.2). This file is compatible with our [uEnv.txt](https://github.com/operezcham90/bee-soc/blob/master/uEnv.txt) that forces the Linux kernel to use a physical root file system to preserve any changes.
+* devicetree.dtb (2016.1). This file describes the external connections of the board such as the USB port.
+* uImage (2016.1). This file has the correct drivers to use the hardware that is described by the devicetree.
 
