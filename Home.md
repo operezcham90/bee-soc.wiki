@@ -6,6 +6,20 @@ The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.
 
 The design uses [AXI GPIO](https://www.xilinx.com/support/documentation/ip_documentation/axi_gpio/v2_0/pg144-axi-gpio.pdf) to allow communication between PS and PL. [Vivado HLx 2017.3](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive.html) was used. 9 integers (32 bit) are received as input, the [Sobel filter](https://en.wikipedia.org/wiki/Sobel_operator) is computed and returned as a single integer.
 
+The 9 input integers have to be written into the following physical memory addresses:
+
+```
+0x41200000
+0x41210000
+0x41220000
+0x41230000
+0x41240000
+0x41250000
+0x41260000
+0x41270000
+0x41280000
+```
+
 # Operating System
 
 Linux can be installed in the PS. It is common to [build Linux](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841996/Linux) for Zynq-7000 projects. But, this project is based on [Linux prebuilt images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images). Two versions were used:
