@@ -273,7 +273,7 @@ sudo make install
 
 ### v0.11.13
 
-This version adds native promise support.
+This version adds native promise support. Same steps as v0.11.9 but follow the instructions of https://github.com/nodejs/node-v0.x-archive/issues/8161 before make.
 
 ## Write to Physical Memory
 
