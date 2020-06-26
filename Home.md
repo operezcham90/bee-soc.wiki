@@ -4,7 +4,7 @@ The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.
 
 # Operating System (OS)
 
-Linux can be installed in the PS. It is common to [build Linux](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841996/Linux) for Zynq-7000 projects. But, this project is based on [Linux prebuilt images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images). Two prebuilt versions were used:
+Linux can be installed in the PS. It is common to [build Linux](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841996/Linux) for Zynq-7000 projects. But, this project is based on [Linux prebuilt images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images). Two versions were used:
 
 * [Zynq 2015.2 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841837/Zynq+2015.2+Release)
 * [Zynq 2016.1 Release](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842531/Zynq+2016.1+Release)
