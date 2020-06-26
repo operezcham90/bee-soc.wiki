@@ -251,7 +251,7 @@ npm -v
 
 ### OpenCV.js
 
-See the examples. Download:
+See the [examples](https://docs.opencv.org/master/dc/de6/tutorial_js_nodejs.html). Download:
 
 ```
 wget https://docs.opencv.org/master/opencv.js
