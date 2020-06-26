@@ -1,6 +1,6 @@
 # General Notes
 
-The project was developed using a [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.html). See the [Xilinx Wiki](https://xilinx-wiki.atlassian.net/wiki/spaces/A/overview) for more information.
+Using a [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.html). See the [Xilinx Wiki](https://xilinx-wiki.atlassian.net/wiki/spaces/A/overview) for more information.
 
 The Honeybee Search Algorithm (HSA) has been tested in other architectures such as [CPU](https://link.springer.com/chapter/10.1007/11732242_38) and [GPU](https://www.mdpi.com/2076-3417/10/6/2122).
 
