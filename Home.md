@@ -8,6 +8,8 @@ The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.
 
 The PS can send data to the PL by writing to physical memory addresses. The first 8 addresses are used as 32 bit integers. They are conected to custom IP cores for [convolution](https://github.com/operezcham90/bee-soc/blob/master/sobel_convolution.vhd). The convolution outputs are connected to another custom IP core to [sum squares](https://github.com/operezcham90/bee-soc/blob/master/sobel_sum_squares.vhd). The output is then connected to the [CORDIC IP Core](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf) which is configured to compute square roots. If the initial 8 integers are the grayscale values of a 3x3 matrix the output will be the [Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator).
 
+The design uses 2,178 of  the 218,600 available LUTs (0.00009%). See the block design.
+
 # Operating System
 
 Linux can be installed in the PS. It is common to [build Linux](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841996/Linux) for Zynq-7000 projects. But, this project is based on [Linux prebuilt images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images). Two versions were used:
