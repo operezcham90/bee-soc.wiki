@@ -21,7 +21,7 @@ The 8 input integers have to be written into the following physical memory addre
 
 The result is read from `0x41280000`.
 
-Custom VHDL modules are used to compute convolution (addition and substraction) and squares (multiplication), but the square root is performed using the [CORDIC IP Core](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf). Since the square root is obtained sequentially, an output signal is used to start the operation (`0x41290000`) and an input signal is used to check if the operation is over (`0x412A0000`).
+Custom VHDL modules are used to compute [convolution](https://github.com/operezcham90/bee-soc/blob/master/gradient.vhd) and [sum of squares](https://github.com/operezcham90/bee-soc/blob/master/sobel.vhd), but the square root is performed using the [CORDIC IP Core](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf). Since the square root is obtained sequentially, an output signal is used to start the operation (`0x41290000`) and an input signal is used to check if the operation is over (`0x412A0000`).
 
 ![Block Design](https://i.imgur.com/qHhd6nq.png)
 [[See full image](https://i.imgur.com/qHhd6nq.png)]
