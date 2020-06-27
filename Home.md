@@ -63,6 +63,45 @@ sudo tar --strip-components=3 -C /media/ubuntu/rootfs -xzpf linaro-precise-ubunt
 ls /media/ubuntu/rootfs/
 ```
 
+# Basic Test
+
+Install busybox to write directly to the memory.
+
+```
+sudo apt-get install busybox
+```
+
+Write dummy data.
+
+```
+sudo busybox devmem 0x41200000 w 0x2
+sudo busybox devmem 0x41210000 w 0x8
+sudo busybox devmem 0x41220000 w 0x4
+sudo busybox devmem 0x41230000 w 0x6
+sudo busybox devmem 0x41240000 w 0x5
+sudo busybox devmem 0x41250000 w 0x3
+sudo busybox devmem 0x41260000 w 0x1
+sudo busybox devmem 0x41270000 w 0x9
+```
+
+Tell CORDIC to start.
+
+```
+sudo busybox devmem 0x41280000 w 0x1
+```
+
+Check if CORDIC is done.
+
+```
+sudo busybox devmem 0x41290000
+```
+
+If CORDIC is done, check the result (should be 0xA).
+
+```
+sudo busybox devmem 0x412A0000
+```
+
 # Software Upgrade
 
 Upgrade GCC.
