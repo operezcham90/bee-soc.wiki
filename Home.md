@@ -1,10 +1,10 @@
-# Evaluation Board
+# Evaluation Board and Development Tools
 
-The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.html) has a [Zynq-7000 SoC](https://www.xilinx.com/products/silicon-devices/soc/zynq-7000.html). The Processing System (PS) has two [ARM A9](https://developer.arm.com/ip-products/processors/cortex-a/cortex-a9) CPUs and the Programmable Logic (PL) has the properties of an [Artix-7](https://www.xilinx.com/products/silicon-devices/fpga/artix-7.html) FPGA.
+The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.html) has a [Zynq-7000 SoC](https://www.xilinx.com/products/silicon-devices/soc/zynq-7000.html). The Processing System (PS) has two [ARM A9](https://developer.arm.com/ip-products/processors/cortex-a/cortex-a9) CPUs and the Programmable Logic (PL) has the properties of an [Artix-7](https://www.xilinx.com/products/silicon-devices/fpga/artix-7.html) FPGA. [Vivado HLx 2017.3](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive.html) can target the ZC706 board and uses legacy [Xilinx SDK](https://www.xilinx.com/products/design-tools/embedded-software/sdk.html) instead of Vitis.
 
 # Reconfigurable Hardware
 
-[Vivado HLx 2017.3](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive.html) was used. The design uses [AXI GPIO](https://www.xilinx.com/support/documentation/ip_documentation/axi_gpio/v2_0/pg144-axi-gpio.pdf) to allow communication between PS and PL. 
+The design uses [AXI GPIO](https://www.xilinx.com/support/documentation/ip_documentation/axi_gpio/v2_0/pg144-axi-gpio.pdf) to allow communication between PS and PL. 
 
 The PS can send data to the PL by writing to physical memory addresses. The first 8 addresses are used as 32 bit integers. They are conected to custom IP cores for [convolution](https://github.com/operezcham90/bee-soc/blob/master/sobel_convolution.vhd). The convolution outputs are connected to another custom IP core to [sum squares](https://github.com/operezcham90/bee-soc/blob/master/sobel_sum_squares.vhd). The output is then connected to the [CORDIC IP Core](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf) which is configured to compute square roots. If the initial 8 integers are the grayscale values of a 3x3 matrix the output will be the [Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator).
 
