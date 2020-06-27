@@ -41,6 +41,16 @@ The following files are used:
 * [devicetree.dtb](https://github.com/operezcham90/bee-soc/blob/master/devicetree.dtb) (2016.1). This file describes the external connections of the board such as the USB port.
 * [uImage](https://github.com/operezcham90/bee-soc/blob/master/uImage) (2016.1). This file has the correct drivers to use the hardware that is described by the devicetree.
 
+### Boot Image
+
+The boot image (BOOT.bin) should contain all the resources that are used to configure both the PS and PL on powerup. In this case, those files are:
+
+* u-boot.elf
+* FSBL.elf, the First Stage Boot Loader generated using Xilinx SDK.
+* sobel_wrapper.bit, the FPGA configuration file generated using Vivado.
+
+### Root File System
+
 # Software Upgrade
 
 Upgrade GCC.
