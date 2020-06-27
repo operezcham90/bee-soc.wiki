@@ -58,7 +58,7 @@ Install Git.
 sudo apt-get install git
 ```
 
-Download and Build CMake (currently v3.16.8).
+Download and build CMake (currently v3.16.8).
 
 ```
 git clone https://github.com/Kitware/CMake.git
@@ -68,4 +68,10 @@ make
 sudo make install
 reboot
 cmake --version
+```
+
+Download and build OpenCV
+
+```
+git clone https://github.com/Kitware/CMake.git
 ```
