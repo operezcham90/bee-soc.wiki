@@ -16,13 +16,15 @@ This block automatically sets the connections of the PS. The normal clock freque
 
 The [CORDIC IP core](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf) implements several geometric and trigonometric operations. In this case it is used to compute the square root of an integer.
 
-### Design
+### Block Design
 
-The PS can send data to the PL by writing to physical memory addresses. The first 8 addresses are used as 32 bit integers. They are conected to custom IP cores for [convolution](https://github.com/operezcham90/bee-soc/blob/master/sobel_convolution.vhd). The convolution outputs are connected to another custom IP core to [sum squares](https://github.com/operezcham90/bee-soc/blob/master/sobel_sum_squares.vhd). If the initial 8 integers are the grayscale values of a 3x3 matrix the output will be the [Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator).
+This design computes the [Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator).
 
-There are other 2 addresses used to coordinate with CORDIC IP, begin signal and finished signal. And 1 address used to read the result. The main clock is set to 250MHz.
+The PS sends 8 integers to the PL. These integers are conected to custom IP cores for [convolution](https://github.com/operezcham90/bee-soc/blob/master/sobel_convolution.vhd). The convolution outputs are connected to another custom IP core to [sum squares](https://github.com/operezcham90/bee-soc/blob/master/sobel_sum_squares.vhd). Then, the square root is computed sequentially using CORDIC.
 
-The design uses 2,178 of  the 218,600 available LUTs (0.00009%). See the [block design](https://i.imgur.com/lY17JrA.png).
+There are two signals used to coordinate with CORDIC, one indicates when the process starts and the other when the result is ready. Finally, the result is sent back to the PS.
+
+The design uses 2,178 of  the 218,600 available LUTs (0.00009%). See the full [block design](https://i.imgur.com/lY17JrA.png).
 
 # Operating System
 
