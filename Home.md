@@ -4,7 +4,9 @@ The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.
 
 # Reconfigurable Hardware
 
-The design uses [AXI GPIO](https://www.xilinx.com/support/documentation/ip_documentation/axi_gpio/v2_0/pg144-axi-gpio.pdf) to allow communication between PS and PL. [Vivado HLx 2017.3](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive.html) was used.
+[Vivado HLx 2017.3](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive.html) was used. The design uses [AXI GPIO](https://www.xilinx.com/support/documentation/ip_documentation/axi_gpio/v2_0/pg144-axi-gpio.pdf) to allow communication between PS and PL.
+
+The PS can send data to the PL by writing to physical memory addresses. The first 8 addresses are used as 32 bit integers. They are conected to custom IP cores for [convolution](https://github.com/operezcham90/bee-soc/blob/master/sobel_convolution.vhd). The convolution outputs are connected to another custom IP core to [sum squares](https://github.com/operezcham90/bee-soc/blob/master/sobel_sum_squares.vhd).
 
 # Operating System
 
