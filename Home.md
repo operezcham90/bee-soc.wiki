@@ -70,10 +70,10 @@ reboot
 cmake --version
 ```
 
-Download and build OpenCV
+Download and build OpenCV 2.4
 
 ```
-git clone https://github.com/opencv/opencv.git
+git clone --branch 2.4 https://github.com/opencv/opencv.git
 cd opencv
 mkdir build
 cd build
