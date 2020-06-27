@@ -6,28 +6,6 @@ The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.
 
 The design uses [AXI GPIO](https://www.xilinx.com/support/documentation/ip_documentation/axi_gpio/v2_0/pg144-axi-gpio.pdf) to allow communication between PS and PL. [Vivado HLx 2017.3](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive.html) was used.
 
-8 integers (32 bit) are received as input, the [Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator) is computed and returned as a single integer.
-
-The 8 input integers have to be written into the following physical memory addresses:
-
-```
-0x41200000
-0x41210000
-0x41220000
-0x41230000
-0x41240000
-0x41250000
-0x41260000
-0x41270000
-```
-
-The result is read from `0x41280000`.
-
-Custom VHDL modules are used to compute [convolution](https://github.com/operezcham90/bee-soc/blob/master/gradient.vhd) and [sum of squares](https://github.com/operezcham90/bee-soc/blob/master/sobel.vhd), but the square root is performed using the [CORDIC IP Core](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf). Since the square root is obtained sequentially, an output signal is used to start the operation (`0x41290000`) and an input signal is used to check if the operation is over (`0x412A0000`).
-
-Block design [[See full image](https://i.imgur.com/qHhd6nq.png)]
-![Block Design](https://i.imgur.com/qHhd6nq.png)
-
 # Operating System
 
 Linux can be installed in the PS. It is common to [build Linux](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841996/Linux) for Zynq-7000 projects. But, this project is based on [Linux prebuilt images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images). Two versions were used:
