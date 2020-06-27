@@ -21,6 +21,8 @@ The 8 input integers have to be written into the following physical memory addre
 
 The result is read from `0x41280000`.
 
+Custom VHDL modules are used to compute convolution and and squares, but the square root is performed using the [CORDIC IP](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf).
+
 # Operating System
 
 Linux can be installed in the PS. It is common to [build Linux](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841996/Linux) for Zynq-7000 projects. But, this project is based on [Linux prebuilt images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images). Two versions were used:
