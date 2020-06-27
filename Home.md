@@ -4,19 +4,19 @@ The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.
 
 # Reconfigurable Hardware
 
-## ZYNQ7 PS
+### ZYNQ7 PS
 
 This block automatically sets the connections of the PS. The normal clock frequency is 50MHz but this project uses the maximum frequency (250MHz).
 
-## AXI GPIO
+### AXI GPIO
 
 [AXI GPIO](https://www.xilinx.com/support/documentation/ip_documentation/axi_gpio/v2_0/pg144-axi-gpio.pdf) allows communication between PS and PL. It can be used either as input or output, the OS can read or write on physical memory addresses. 
 
-## CORDIC IP
+### CORDIC IP
 
 The [CORDIC IP core](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf) implements several geometric and trigonometric operations. In this case it is used to compute the square root of an integer.
 
-## Design
+### Design
 
 The PS can send data to the PL by writing to physical memory addresses. The first 8 addresses are used as 32 bit integers. They are conected to custom IP cores for [convolution](https://github.com/operezcham90/bee-soc/blob/master/sobel_convolution.vhd). The convolution outputs are connected to another custom IP core to [sum squares](https://github.com/operezcham90/bee-soc/blob/master/sobel_sum_squares.vhd). If the initial 8 integers are the grayscale values of a 3x3 matrix the output will be the [Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator).
 
