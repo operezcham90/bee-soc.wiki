@@ -21,7 +21,7 @@ The 8 input integers have to be written into the following physical memory addre
 
 The result is read from `0x41280000`.
 
-Custom VHDL modules are used to compute convolution and and squares, but the square root is performed using the [CORDIC IP](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf).
+Custom VHDL modules are used to compute convolution (addition and substraction) and squares (multiplication), but the square root is performed using the [CORDIC IP](https://www.xilinx.com/support/documentation/ip_documentation/cordic/v6_0/pg105-cordic.pdf).
 
 # Operating System
 
