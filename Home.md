@@ -26,6 +26,8 @@ There are two signals used to coordinate with CORDIC, one indicates when the pro
 
 The design uses 2,178 of  the 218,600 available LUTs (0.00009%). See the full [block design](https://i.imgur.com/lY17JrA.png).
 
+![Block Design](https://i.imgur.com/lY17JrA.png)
+
 # Operating System
 
 Linux can be installed in the PS. It is common to [build Linux](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841996/Linux) for Zynq-7000 projects. But, this project is based on [Linux prebuilt images](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842316/Linux+Prebuilt+Images). Two versions were used:
