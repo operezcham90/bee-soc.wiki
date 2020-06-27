@@ -66,4 +66,6 @@ cd CMake
 ./configure
 make
 sudo make install
+reboot
+cmake --version
 ```
