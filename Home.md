@@ -73,5 +73,15 @@ cmake --version
 Download and build OpenCV
 
 ```
-git clone https://github.com/Kitware/CMake.git
+git clone https://github.com/opencv/opencv.git
+cd opencv
+mkdir build
+cd build
+cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
+make
+sudo make install
+sudo find / -name "libopencv_core.so.*"
+sudo gedit /etc/ld.so.conf.d/opencv.conf
 ```
+
+Add the path to the `/build/lib/` folder. Finally use `sudo ldconfig -v | grep opencv`.
