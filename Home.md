@@ -51,6 +51,18 @@ The boot image (BOOT.bin) should contain all the resources that are used to conf
 
 ### Root File System
 
+An SD card is used as root file system. Two partitions are created using gparted.
+
+![gparted](https://i.imgur.com/65R54dM.png)
+
+The root folder structure is downloaded and written to the SD card.
+
+```
+wget http://releases.linaro.org/archive/12.12/ubuntu/vexpress/linaro-precise-ubuntu-desktop-20121124-560.tar.gz
+sudo tar --strip-components=3 -C /media/ubuntu/rootfs -xzpf linaro-precise-ubuntu-desktop-20121124-560.tar.gz binary/boot/filesystem.dir
+ls /media/ubuntu/rootfs/
+```
+
 # Software Upgrade
 
 Upgrade GCC.
