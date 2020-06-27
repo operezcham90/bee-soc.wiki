@@ -58,7 +58,7 @@ Install Git.
 sudo apt-get install git
 ```
 
-Download and Build CMake.
+Download and Build CMake (currently v3.16.8).
 
 ```
 git clone https://github.com/Kitware/CMake.git
