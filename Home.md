@@ -135,9 +135,9 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /u
 Install NodeJS.
 
 ```
-wget https://nodejs.org/dist/latest-v8.x/node-v8.17.0-linux-armv7l.tar.gz
-tar -xzf node-v8.17.0-linux-armv7l.tar.gz
-cd node-v8.17.0-linux-armv7l
+wget https://nodejs.org/dist/latest-v9.x/node-v9.11.2-linux-armv7l.tar.gz
+tar -xzf node-v9.11.2-linux-armv7l.tar.gz
+cd node*
 sudo cp -R * /usr/local/
 node -v
 npm -v
