@@ -148,21 +148,3 @@ npm -v
 ```
 sudo apt-get install git
 ```
-
-### CMake
-
-```
-git clone --branch v2.8.12.2 https://github.com/Kitware/CMake.git
-cd CMake
-./configure
-make
-sudo make install
-reboot
-cmake --version
-```
-
-### OpenCV
-
-```
-git clone --branch 2.4 https://github.com/opencv/opencv.git
-```
