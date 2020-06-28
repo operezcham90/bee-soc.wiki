@@ -360,3 +360,21 @@ sudo gedit /etc/ld.so.conf.d/opencv.conf
 ```
 
 Add the path to the `/build/lib/` folder. Finally use `sudo ldconfig -v | grep opencv`.
+
+### CMake
+
+```
+git clone --branch v2.8.12.2 https://github.com/Kitware/CMake.git
+cd CMake
+./configure
+make
+sudo make install
+reboot
+cmake --version
+```
+
+### OpenCV
+
+```
+git clone --branch 2.4 https://github.com/opencv/opencv.git
+```
