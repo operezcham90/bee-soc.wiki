@@ -315,3 +315,48 @@ sudo apt-get update
 sudo apt-get install gcc g++ gcc-5 g++-5 gcc-6 g++-6
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /usr/bin/g++ g++ /usr/bin/g++-6
 ```
+
+# Software Upgrade
+
+Upgrade GCC.
+
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install gcc g++ gcc-5 g++-5 gcc-6 g++-6
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /usr/bin/g++ g++ /usr/bin/g++-6
+```
+
+Install Git.
+
+```
+sudo apt-get install git
+```
+
+Download and build CMake (currently v3.16.8).
+
+```
+git clone https://github.com/Kitware/CMake.git
+cd CMake
+./configure
+make
+sudo make install
+reboot
+cmake --version
+```
+
+Download and build OpenCV 2.4
+
+```
+git clone --branch 2.4 https://github.com/opencv/opencv.git
+cd opencv
+mkdir build
+cd build
+cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
+make
+sudo make install
+sudo find / -name "libopencv_core.so.*"
+sudo gedit /etc/ld.so.conf.d/opencv.conf
+```
+
+Add the path to the `/build/lib/` folder. Finally use `sudo ldconfig -v | grep opencv`.
