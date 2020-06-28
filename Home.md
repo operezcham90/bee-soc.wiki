@@ -6,7 +6,7 @@ The [ZC706 board](https://www.xilinx.com/products/boards-and-kits/ek-z7-zc706-g.
 
 ### ZYNQ7 PS
 
-This block automatically sets the connections of the PS. The normal clock frequency is 50MHz but this project uses the maximum frequency (250MHz). The maximum CPU clock frequency of 800Mz is used.
+This block automatically sets the connections of the PS. The normal clock frequency is 50MHz but this project uses the maximum frequency (250MHz). The maximum CPU clock frequency of 800MHz is used.
 
 ### AXI GPIO
 
