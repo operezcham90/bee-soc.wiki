@@ -149,7 +149,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /u
 sudo apt-get install git
 ```
 
-CMake
+### CMake
 
 ```
 git clone https://github.com/Kitware/CMake.git
