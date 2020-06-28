@@ -121,9 +121,9 @@ ifconfig
 
 The default user and password are linaro, linaro.
 
-### NodeJS v8.17.0
+### NodeJS
 
-Install NodeJS for arm7l (32 bit).
+Install NodeJS.
 
 ```
 wget https://nodejs.org/dist/latest-v8.x/node-v8.17.0-linux-armv7l.tar.gz
@@ -132,4 +132,10 @@ cd node-v8.17.0-linux-armv7l
 sudo cp -R * /usr/local/
 node -v
 npm -v
+```
+
+### OpenCV
+
+```
+git clone --branch 2.4 https://github.com/opencv/opencv.git
 ```
