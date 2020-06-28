@@ -104,19 +104,6 @@ If CORDIC is done, check the result (should be 0xA).
 sudo busybox devmem 0x412A0000
 ```
 
-### NodeJS v8.17.0
-
-Install NodeJS for arm7l (32 bit).
-
-```
-wget https://nodejs.org/dist/latest-v8.x/node-v8.17.0-linux-armv7l.tar.gz
-tar -xzf node-v8.17.0-linux-armv7l.tar.gz
-cd node-v8.17.0-linux-armv7l
-sudo cp -R * /usr/local/
-node -v
-npm -v
-```
-
 ### SSH
 
 Install SSH if remote access is required.
@@ -133,3 +120,16 @@ ifconfig
 ```
 
 The default user and password are linaro, linaro.
+
+### NodeJS v8.17.0
+
+Install NodeJS for arm7l (32 bit).
+
+```
+wget https://nodejs.org/dist/latest-v8.x/node-v8.17.0-linux-armv7l.tar.gz
+tar -xzf node-v8.17.0-linux-armv7l.tar.gz
+cd node-v8.17.0-linux-armv7l
+sudo cp -R * /usr/local/
+node -v
+npm -v
+```
