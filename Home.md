@@ -102,47 +102,15 @@ If CORDIC is done, check the result (should be 0xA).
 sudo busybox devmem 0x412A0000
 ```
 
-# Software Upgrade
+# NodeJS v8.17.0
 
-Upgrade GCC.
-
-```
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-sudo apt-get update
-sudo apt-get install gcc g++ gcc-5 g++-5 gcc-6 g++-6
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /usr/bin/g++ g++ /usr/bin/g++-6
-```
-
-Install Git.
+Install NodeJS for arm7l (32 bit).
 
 ```
-sudo apt-get install git
+wget https://nodejs.org/dist/latest-v8.x/node-v8.17.0-linux-armv7l.tar.gz
+tar -xzf node-v8.17.0-linux-armv7l.tar.gz
+cd node-v8.17.0-linux-armv7l
+sudo cp -R * /usr/local/
+node -v
+npm -v
 ```
-
-Download and build CMake (currently v3.16.8).
-
-```
-git clone https://github.com/Kitware/CMake.git
-cd CMake
-./configure
-make
-sudo make install
-reboot
-cmake --version
-```
-
-Download and build OpenCV 2.4
-
-```
-git clone --branch 2.4 https://github.com/opencv/opencv.git
-cd opencv
-mkdir build
-cd build
-cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
-make
-sudo make install
-sudo find / -name "libopencv_core.so.*"
-sudo gedit /etc/ld.so.conf.d/opencv.conf
-```
-
-Add the path to the `/build/lib/` folder. Finally use `sudo ldconfig -v | grep opencv`.
