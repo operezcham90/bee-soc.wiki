@@ -152,7 +152,7 @@ sudo apt-get install git
 ### CMake
 
 ```
-git clone https://github.com/Kitware/CMake.git
+git clone --branch v2.8.12.2 https://github.com/Kitware/CMake.git
 cd CMake
 ./configure
 make
