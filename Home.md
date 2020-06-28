@@ -24,9 +24,9 @@ The PS sends 8 integers to the PL. These integers are conected to custom IP core
 
 There are two signals used to coordinate with CORDIC, one indicates when the process starts and the other when the result is ready. Finally, the result is sent back to the PS.
 
-The design uses 2,178 of  the 218,600 available LUTs (0.00009%). See the full [block design](https://i.imgur.com/lY17JrA.png).
+The design uses 2,178 of  the 218,600 available LUTs (0.00009%). See the full [block design](https://i.imgur.com/vwGEUTS.png).
 
-![Block Design](https://i.imgur.com/lY17JrA.png)
+![Block Design](https://i.imgur.com/vwGEUTS.png)
 
 # Operating System
 
