@@ -132,7 +132,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /u
 
 ### NodeJS
 
-Install NodeJS.
+Install NodeJS (GCC is needed).
 
 ```
 wget https://nodejs.org/dist/latest-v9.x/node-v9.11.2-linux-armv7l.tar.gz
