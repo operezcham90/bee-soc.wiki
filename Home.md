@@ -134,6 +134,24 @@ node -v
 npm -v
 ```
 
+Install Git.
+
+```
+sudo apt-get install git
+```
+
+Download and build CMake (currently v3.16.8).
+
+```
+git clone https://github.com/Kitware/CMake.git
+cd CMake
+./configure
+make
+sudo make install
+reboot
+cmake --version
+```
+
 ### OpenCV
 
 ```
