@@ -134,13 +134,22 @@ node -v
 npm -v
 ```
 
-Install Git.
+### GCC
+
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install gcc g++ gcc-5 g++-5 gcc-6 g++-6
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /usr/bin/g++ g++ /usr/bin/g++-6
+```
+
+### Git
 
 ```
 sudo apt-get install git
 ```
 
-Download and build CMake (currently v3.16.8).
+CMake
 
 ```
 git clone https://github.com/Kitware/CMake.git
