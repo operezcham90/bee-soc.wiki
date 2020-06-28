@@ -114,3 +114,20 @@ sudo cp -R * /usr/local/
 node -v
 npm -v
 ```
+
+# SSH
+
+Install SSH if remote access is required.
+
+```
+sudo apt-get install openssh-server
+sudo /etc/init.d/ssh start
+```
+
+Check the IP address.
+
+```
+ifconfig
+```
+
+The default user and password are linaro, linaro.
