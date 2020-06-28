@@ -63,7 +63,9 @@ sudo tar --strip-components=3 -C /media/ubuntu/rootfs -xzpf linaro-precise-ubunt
 ls /media/ubuntu/rootfs/
 ```
 
-# Basic Test
+# Software
+
+### Basic Test
 
 Install busybox to write directly to the memory.
 
@@ -102,7 +104,7 @@ If CORDIC is done, check the result (should be 0xA).
 sudo busybox devmem 0x412A0000
 ```
 
-# NodeJS v8.17.0
+### NodeJS v8.17.0
 
 Install NodeJS for arm7l (32 bit).
 
@@ -115,7 +117,7 @@ node -v
 npm -v
 ```
 
-# SSH
+### SSH
 
 Install SSH if remote access is required.
 
