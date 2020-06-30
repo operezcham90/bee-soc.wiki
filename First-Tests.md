@@ -249,32 +249,6 @@ npm config set registry http://registry.npmjs.org/
 npm -v
 ```
 
-### OpenCV.js
-
-See the [examples](https://docs.opencv.org/master/dc/de6/tutorial_js_nodejs.html). Download:
-
-```
-wget https://docs.opencv.org/master/opencv.js
-wget https://docs.opencv.org/master/utils.js
-```
-
-### v0.11.9
-
-First install the essential build tools. Then use the following commands:
-
-```
-wget http://nodejs.org/dist/v0.11.9/node-v0.11.9.tar.gz
-tar -zxvf node-v0.11.9.tar.gz
-cd node-v0.11.9
-./configure --without-snapshot --dest-cpu=arm --dest-os=linux
-make
-sudo make install
-```
-
-### v0.11.13
-
-This version adds native promise support. Same steps as v0.11.9 but follow the instructions of https://github.com/nodejs/node-v0.x-archive/issues/8161 before make.
-
 ## Write to Physical Memory
 
 Install busybox devmem.
@@ -316,23 +290,6 @@ sudo apt-get install gcc g++ gcc-5 g++-5 gcc-6 g++-6
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /usr/bin/g++ g++ /usr/bin/g++-6
 ```
 
-# Software Upgrade
-
-Upgrade GCC.
-
-```
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-sudo apt-get update
-sudo apt-get install gcc g++ gcc-5 g++-5 gcc-6 g++-6
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /usr/bin/g++ g++ /usr/bin/g++-6
-```
-
-Install Git.
-
-```
-sudo apt-get install git
-```
-
 Download and build CMake (currently v3.16.8).
 
 ```
@@ -343,38 +300,4 @@ make
 sudo make install
 reboot
 cmake --version
-```
-
-Download and build OpenCV 2.4
-
-```
-git clone --branch 2.4 https://github.com/opencv/opencv.git
-cd opencv
-mkdir build
-cd build
-cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
-make
-sudo make install
-sudo find / -name "libopencv_core.so.*"
-sudo gedit /etc/ld.so.conf.d/opencv.conf
-```
-
-Add the path to the `/build/lib/` folder. Finally use `sudo ldconfig -v | grep opencv`.
-
-### CMake
-
-```
-git clone --branch v2.8.12.2 https://github.com/Kitware/CMake.git
-cd CMake
-./configure
-make
-sudo make install
-reboot
-cmake --version
-```
-
-### OpenCV
-
-```
-git clone --branch 2.4 https://github.com/opencv/opencv.git
 ```
