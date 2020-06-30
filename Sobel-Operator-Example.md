@@ -20,7 +20,7 @@ The [CORDIC IP core](https://www.xilinx.com/support/documentation/ip_documentati
 
 This design computes the [Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator).
 
-The PS sends 8 integers to the PL. These integers are conected to custom IP cores for [convolution](https://github.com/operezcham90/bee-soc/blob/master/sobel_convolution.vhd). The convolution outputs are connected to another custom IP core to [sum squares](https://github.com/operezcham90/bee-soc/blob/master/sobel_sum_squares.vhd). Then, the square root is computed sequentially using CORDIC.
+The PS sends 8 integers to the PL. These integers are conected to custom IP cores for [convolution](https://github.com/operezcham90/bee-soc/blob/master/sobel/vhdl/sobel_convolution.vhd). The convolution outputs are connected to another custom IP core to [sum squares](https://github.com/operezcham90/bee-soc/blob/master/sobel/vhdl/sobel_sum_squares.vhd). Then, the square root is computed sequentially using CORDIC.
 
 There are two signals used to coordinate with CORDIC, one indicates when the process starts and the other when the result is ready. Finally, the result is sent back to the PS.
 
@@ -37,9 +37,9 @@ Linux can be installed in the PS. It is common to [build Linux](https://xilinx-w
 
 The following files are used:
 
-* [u-boot.elf](https://github.com/operezcham90/bee-soc/blob/master/u-boot.elf) (2015.2). This file is compatible with our [uEnv.txt](https://github.com/operezcham90/bee-soc/blob/master/uEnv.txt) that forces the Linux kernel to use a physical root file system.
-* [devicetree.dtb](https://github.com/operezcham90/bee-soc/blob/master/devicetree.dtb) (2016.1). This file describes the external connections of the board such as the USB port.
-* [uImage](https://github.com/operezcham90/bee-soc/blob/master/uImage) (2016.1). This file has the correct drivers to use the hardware that is described by the devicetree.
+* [u-boot.elf](https://github.com/operezcham90/bee-soc/blob/master/sobel/linux/u-boot.elf) (2015.2). This file is compatible with our [uEnv.txt](https://github.com/operezcham90/bee-soc/blob/master/sobel/linux/uEnv.txt) that forces the Linux kernel to use a physical root file system.
+* [devicetree.dtb](https://github.com/operezcham90/bee-soc/blob/master/sobel/linux/devicetree.dtb) (2016.1). This file describes the external connections of the board such as the USB port.
+* [uImage](https://github.com/operezcham90/bee-soc/blob/master/sobel/linux/uImage) (2016.1). This file has the correct drivers to use the hardware that is described by the devicetree.
 
 ### Boot Image
 
@@ -65,7 +65,7 @@ ls /media/ubuntu/rootfs/
 
 # Software
 
-### Basic Test
+### Busybox Devmem
 
 Install busybox to write directly to the memory.
 
