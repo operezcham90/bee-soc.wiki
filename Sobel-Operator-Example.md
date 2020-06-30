@@ -148,3 +148,7 @@ npm -v
 ```
 sudo apt-get install git
 ```
+
+### Server Application
+
+An image file is read and striped down to send only raw byte data. The server side uses the custom hardware design to apply the Sobel operator on the image. See the [code](https://github.com/operezcham90/bee-soc/tree/master/sobel/server).
