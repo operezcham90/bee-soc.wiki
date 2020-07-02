@@ -9,9 +9,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /u
 
 # CMake
 
-https://github.com/Kitware/CMake/releases/tag/v3.0.0
-
-Download [CMake v2.8.12.1 sources](https://github.com/Kitware/CMake/releases?after=v2.8.12.1). To compile:
+Download [CMake v3.0.0](https://github.com/Kitware/CMake/releases/tag/v3.0.0). To compile:
 
 ```
 ./configure
