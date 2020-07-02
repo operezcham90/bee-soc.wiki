@@ -16,3 +16,27 @@ Download [CMake v2.8.12.1 sources](https://github.com/Kitware/CMake/releases?aft
 make
 sudo make install
 ```
+
+# OpenCV
+
+Download [OpenCV v2.4](https://github.com/opencv/opencv/tree/2.4)
+```
+cd opencv-2.4
+mkdir build
+cd build
+cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
+make
+sudo make install
+```
+
+Configure
+```
+sudo find / -name "libopencv_core.so.2.4*"
+sudo gedit /etc/ld.so.conf.d/opencv.conf
+```
+
+Write the path to the libraries in the file. Possibly /home/opencv-2.4/build/lib/
+
+```
+sudo ldconfig -v
+```
