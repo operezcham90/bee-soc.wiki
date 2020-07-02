@@ -121,6 +121,12 @@ ifconfig
 
 The default user and password are linaro, linaro.
 
+To change the root passwrod:
+
+```
+passwd
+```
+
 ### GCC
 
 ```
