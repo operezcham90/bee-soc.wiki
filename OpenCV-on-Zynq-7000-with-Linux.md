@@ -12,6 +12,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 80 --slave /u
 Download [CMake v3.0.0](https://github.com/Kitware/CMake/releases/tag/v3.0.0)
 
 ```
+cd CMake*
 ./configure
 make
 sudo make install
