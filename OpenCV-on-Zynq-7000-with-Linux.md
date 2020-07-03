@@ -30,13 +30,18 @@ make
 sudo make install
 ```
 
-Configure
+Find the full path to the OpenCV libraries
 ```
 sudo find / -name "libopencv_core.so.2.4*"
+```
+
+Write the path you found to the configuration file
+
+```
 sudo nano /etc/ld.so.conf.d/opencv.conf
 ```
 
-Write the path to the libraries in the file. The .../lib/ folder.
+Load the configuration
 
 ```
 sudo ldconfig -v
